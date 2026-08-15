@@ -369,5 +369,40 @@
     "slug": "wallabag",
     "url": "https://www.wallabag.org/",
     "wikipedia_url": ""
+  },
+  {
+    "development_stage": "released",
+    "description": "Offline desktop app for inspecting and removing metadata from images, Office documents, PDFs, and text files.",
+    "license_url": "https://github.com/Moresyl/metaclean/blob/main/LICENSE",
+    "logo": "metaclean.svg",
+    "notes": "Files are processed locally on the device and are never uploaded to a remote service.",
+    "privacy_url": "https://github.com/Moresyl/metaclean#privacy-and-security",
+    "source_url": "https://github.com/Moresyl/metaclean",
+    "name": "MetaClean",
+    "tos_url": "",
+    "url": "https://github.com/Moresyl/metaclean",
+    "wikipedia_url": "",
+    "protocols": [],
+    "categories": [
+      {
+        "name": "GNU/Linux",
+        "subcategories": [
+          "Metadata Removal"
+        ]
+      },
+      {
+        "name": "OS X",
+        "subcategories": [
+          "Metadata Removal"
+        ]
+      },
+      {
+        "name": "Windows",
+        "subcategories": [
+          "Metadata Removal"
+        ]
+      }
+    ],
+    "slug": "metaclean"
   }
 ]

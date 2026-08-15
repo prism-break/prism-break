@@ -113,6 +113,41 @@
     "description": "เปิดใช้งาน JavaScript, Java และ Flash สำหรับไซต์ที่คุณเชื่อถือเท่านั้น",
     "notes": "ติดตั้ง ** NoScript ** และเปิดใช้งาน 'ห้ามใช้สคริปต์ทั่วโลก' เพื่อปรับปรุงความปลอดภัยของเบราว์เซอร์ของคุณโดยป้องกันการโจมตี 0 วัน JavaScript นี่เป็นตัวเลือกที่รุนแรงเนื่องจากจะทำให้เว็บไซต์จำนวนมากไม่สามารถใช้งานได้เนื่องจากต้องพึ่งพา JavaScript เป็นอย่างมาก\n\nNoScript เสนอรายการที่อนุญาตพิเศษที่คุณสามารถใช้เพื่อเลือกเปิดใช้งานบนเว็บไซต์ที่เป็น JavaScript ที่คุณเชื่อถือได้ แต่จะถือว่า [ไม่ดีอย่างยิ่งสำหรับการไม่เปิดเผยตัวตนของคุณ](https://www.torproject.org/docs/faq.html.en#TBBJavaScriptEnabled) หากคุณใช้ NoScript กับ ** Tor Browser **",
     "slug": "noscript"
+  },
+  {
+    "development_stage": "released",
+    "description": "Offline desktop app for inspecting and removing metadata from images, Office documents, PDFs, and text files.",
+    "license_url": "https://github.com/Moresyl/metaclean/blob/main/LICENSE",
+    "logo": "metaclean.svg",
+    "notes": "Files are processed locally on the device and are never uploaded to a remote service.",
+    "privacy_url": "https://github.com/Moresyl/metaclean#privacy-and-security",
+    "source_url": "https://github.com/Moresyl/metaclean",
+    "name": "MetaClean",
+    "tos_url": "",
+    "url": "https://github.com/Moresyl/metaclean",
+    "wikipedia_url": "",
+    "protocols": [],
+    "categories": [
+      {
+        "name": "GNU/Linux",
+        "subcategories": [
+          "Metadata Removal"
+        ]
+      },
+      {
+        "name": "OS X",
+        "subcategories": [
+          "Metadata Removal"
+        ]
+      },
+      {
+        "name": "Windows",
+        "subcategories": [
+          "Metadata Removal"
+        ]
+      }
+    ],
+    "slug": "metaclean"
   }
 ]
 
